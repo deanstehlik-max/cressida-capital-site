@@ -5,6 +5,7 @@ import StatStrip from '@/components/StatStrip';
 import ClosingsTable from '@/components/ClosingsTable';
 import LoanProgramsTable from '@/components/LoanProgramsTable';
 import Footer from '@/components/Footer';
+import SubmitLoanAppLink from '@/components/SubmitLoanAppLink';
 import { brand } from '@/lib/brand';
 import { getClosings } from '@/lib/closings';
 import { getPublishedInsights } from '@/lib/insights';
@@ -103,12 +104,17 @@ export default async function HomePage() {
           <div className="text-sm text-[#B9C6BF]">
             A Cressida Loan Officer &middot; {brand.phone} &middot; {brand.email}
           </div>
-          <a
-            href="/start-a-loan-request"
-            className="inline-block px-5 py-[11px] text-[13.5px] font-medium bg-brass border border-brass text-white"
-          >
-            Start a Loan Request
-          </a>
+          <div className="flex gap-[14px] flex-wrap">
+            <a
+              href="/start-a-loan-request"
+              className="inline-block px-5 py-[11px] text-[13.5px] font-medium bg-brass border border-brass text-white"
+            >
+              Start a Loan Request
+            </a>
+            <SubmitLoanAppLink variant="secondaryOnDark">
+              Submit a Loan
+            </SubmitLoanAppLink>
+          </div>
         </div>
       </div>
 

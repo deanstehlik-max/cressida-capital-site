@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import SubmitLoanAppLink from '@/components/SubmitLoanAppLink';
 import { brand } from '@/lib/brand';
 import { getBenchmarkRates } from '@/lib/rates';
 
@@ -32,7 +33,13 @@ export default async function Hero() {
             >
               Speak with a Mortgage Advisor
             </Link>
+            <SubmitLoanAppLink variant="secondaryOnDark">
+              Submit a Loan
+            </SubmitLoanAppLink>
           </div>
+          <p className="mt-3 text-xs text-[#8FA098] max-w-[46ch]">
+            Mobile Loan App &mdash; submit a deal from your phone or desktop.
+          </p>
           <div className="mt-[26px] text-xs text-[#8FA098]">
             {brand.license} &middot; {brand.city}, {brand.region}
           </div>

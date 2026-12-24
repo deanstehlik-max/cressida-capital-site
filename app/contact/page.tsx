@@ -4,6 +4,7 @@ import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd';
 import LoanRequestForm from '@/components/LoanRequestForm';
+import SubmitLoanAppLink from '@/components/SubmitLoanAppLink';
 import { brand } from '@/lib/brand';
 
 export const metadata: Metadata = {
@@ -51,6 +52,9 @@ export default function ContactPage() {
               >
                 Call {brand.phone}
               </a>
+              <SubmitLoanAppLink className="inline-block px-5 py-[11px] text-[13.5px] font-medium border border-brass-light text-brass-light hover:bg-brass-light hover:text-forest transition-colors">
+                Submit a Deal Now on Mobile or Web
+              </SubmitLoanAppLink>
             </div>
           </div>
 
@@ -98,10 +102,18 @@ export default function ContactPage() {
           <h2 className="font-display text-[28px] font-medium mb-2">
             Start a Loan Request
           </h2>
-          <p className="text-slate text-sm max-w-[52ch] mb-8">
+          <p className="text-slate text-sm max-w-[52ch] mb-4">
             Tell us about the deal below and a Cressida Loan Officer will follow
             up.
           </p>
+          <div className="mb-8 pb-6 border-b border-hair">
+            <p className="text-sm text-slate max-w-[52ch] mb-3">
+              Or submit the deal on mobile or web.
+            </p>
+            <SubmitLoanAppLink variant="secondaryOnLight">
+              Submit a Deal Now on Mobile or Web
+            </SubmitLoanAppLink>
+          </div>
           <LoanRequestForm sourcePage="/contact" variant="underline" />
         </div>
       </section>

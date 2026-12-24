@@ -3,6 +3,7 @@ import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import FaqJsonLd from '@/components/FaqJsonLd';
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd';
+import ProgramPageCtas from '@/components/ProgramPageCtas';
 
 export const metadata: Metadata = {
   title: 'Multifamily & CMBS Loans for Commercial Real Estate',
@@ -95,12 +96,7 @@ export default function MultifamilyCmbsPage() {
           </div>
         </section>
 
-        <a
-          href="/start-a-loan-request"
-          className="inline-block px-6 py-3 text-sm font-medium bg-brass text-white"
-        >
-          Start a Loan Request
-        </a>
+        <ProgramPageCtas />
       </div>
 
       <Footer />
