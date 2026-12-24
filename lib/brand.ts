@@ -17,6 +17,8 @@ export const brand = {
   region: 'CA',
   country: 'US',
   url: 'https://www.cressidacapital.com',
+  // Cressida Direct's installable Submit a Loan mobile web app.
+  submitLoanAppUrl: 'https://cressida-direct.apps.grok.bot',
   stats: {
     financingArranged: '$800M+',
     lenderRelationships: '100+',

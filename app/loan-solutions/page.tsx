@@ -7,6 +7,7 @@ import LoanProgramsTable, {
   getProgramCount,
 } from '@/components/LoanProgramsTable';
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd';
+import SubmitLoanAppLink from '@/components/SubmitLoanAppLink';
 import { brand } from '@/lib/brand';
 
 export const metadata: Metadata = {
@@ -76,7 +77,8 @@ export default function LoanSolutionsPage() {
             </h2>
             <p className="mt-4 text-[16.5px] text-[#C9D3CC] max-w-[52ch]">
               Tell a Cressida Loan Officer about the deal and we&rsquo;ll match
-              it to the right structure.
+              it to the right structure. Borrowers and referral partners can
+              also submit a deal on mobile or web.
             </p>
             <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-[#C9D3CC]">
               <a href={phoneHref} className="hover:text-brass-light">
@@ -91,13 +93,16 @@ export default function LoanSolutionsPage() {
             </div>
           </div>
 
-          <div className="min-[880px]:text-right">
+          <div className="min-[880px]:text-right flex flex-wrap gap-[14px] min-[880px]:justify-end">
             <Link
               href="/start-a-loan-request"
               className="inline-block px-5 py-[11px] text-[13.5px] font-medium bg-brass border border-brass text-white hover:bg-transparent hover:text-brass-light transition-colors"
             >
               Start a Loan Request
             </Link>
+            <SubmitLoanAppLink variant="secondaryOnDark">
+              Submit a Loan
+            </SubmitLoanAppLink>
           </div>
         </div>
       </section>

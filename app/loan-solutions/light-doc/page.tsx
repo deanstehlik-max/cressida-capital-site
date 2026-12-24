@@ -3,6 +3,7 @@ import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import FaqJsonLd from '@/components/FaqJsonLd';
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd';
+import ProgramPageCtas from '@/components/ProgramPageCtas';
 import { brand } from '@/lib/brand';
 
 export const metadata: Metadata = {
@@ -89,12 +90,10 @@ export default function LightDocPage() {
           </div>
         </section>
 
-        <a
-          href="/start-a-loan-request"
-          className="inline-block px-6 py-3 text-sm font-medium bg-brass text-white"
-        >
-          Start a Loan Request
-        </a>
+        <ProgramPageCtas
+          submitLabel="Mobile Loan App"
+          note="Cressida Direct is a direct lender. Submit a Light Doc loan on mobile or web."
+        />
       </div>
 
       <Footer />

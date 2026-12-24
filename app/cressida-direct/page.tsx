@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd';
+import SubmitLoanAppLink from '@/components/SubmitLoanAppLink';
 import { brand } from '@/lib/brand';
 
 const CRESSIDA_DIRECT_URL = 'https://www.cressidadirect.com';
@@ -58,9 +59,9 @@ export default function CressidaDirectPage() {
             small-balance deals.
           </p>
           <p className="text-slate">
-            Apply and manage Direct loan requests on the dedicated Cressida
-            Direct site, or start a request here if you are not sure which
-            path fits.
+            Submit a Direct loan on the Cressida Direct mobile loan app, visit
+            the dedicated Cressida Direct site, or start a request here if you
+            are not sure which path fits.
           </p>
         </section>
 
@@ -88,11 +89,14 @@ export default function CressidaDirectPage() {
         </section>
 
         <div className="flex gap-3 flex-wrap">
+          <SubmitLoanAppLink variant="programPrimary">
+            Submit a Loan
+          </SubmitLoanAppLink>
           <a
             href={CRESSIDA_DIRECT_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block px-6 py-3 text-sm font-medium bg-brass text-white"
+            className="inline-block px-6 py-3 text-sm font-medium border border-brass text-brass"
           >
             Visit Cressida Direct
           </a>
@@ -103,6 +107,10 @@ export default function CressidaDirectPage() {
             Start a Loan Request
           </Link>
         </div>
+        <p className="mt-3 text-sm text-slate max-w-[52ch]">
+          Mobile Loan App &mdash; Cressida Direct&rsquo;s direct-lending
+          submission tool for phone and desktop.
+        </p>
       </div>
 
       <Footer />

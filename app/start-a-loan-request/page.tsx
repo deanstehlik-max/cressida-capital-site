@@ -3,6 +3,7 @@ import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import BreadcrumbJsonLd from '@/components/BreadcrumbJsonLd';
 import LoanRequestForm from '@/components/LoanRequestForm';
+import SubmitLoanAppLink from '@/components/SubmitLoanAppLink';
 import { brand } from '@/lib/brand';
 
 export const metadata: Metadata = {
@@ -28,10 +29,18 @@ export default function StartALoanRequestPage() {
           <h1 className="font-display text-[40px] font-medium max-w-[16ch] mb-4">
             Start a Loan Request
           </h1>
-          <p className="text-slate max-w-[46ch] mb-10">
+          <p className="text-slate max-w-[46ch] mb-6">
             Tell us about your deal and a Cressida Loan Officer will follow
             up. For time-sensitive requests, calling directly is fastest.
           </p>
+          <div className="mb-10">
+            <p className="text-sm text-slate max-w-[46ch] mb-3">
+              Prefer to submit from your phone? Use the mobile loan app.
+            </p>
+            <SubmitLoanAppLink variant="secondaryOnLight">
+              Submit a Deal Now on Mobile or Web
+            </SubmitLoanAppLink>
+          </div>
 
           <div className="border-t border-hair pt-6 space-y-4 text-sm">
             <ContactRow label="Phone" value={brand.phone} href={`tel:${brand.phone.replace(/[^\d]/g, '')}`} />
